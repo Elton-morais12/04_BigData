@@ -20,3 +20,35 @@
 #     print('Pontuação ruim')
 # else:
     # print('Pontuação Baixa')    
+
+
+# Verificação de login
+# usuario = input('informe o usuario: ').lower()
+# senha = input('Digite a senha: ')
+
+# print(usuario)
+
+# if usuario == 'admin' and senha == '1234':
+#     print('O pai ta on')
+# else:
+#     print('Ops! Usuario ou senha incorreto')
+
+# Condição para brinde
+# compra = float(input('Valor da compra '))
+# cliente_frequente = input('cliente frequente? [S/N]').lower()
+
+# if compra >= 1000 or cliente_frequente == 's':
+#     print('voce tem direito a brinde')
+# else:
+#     print('Sem Brinde!')
+
+# nota = float(input('Informe a nota: '))
+# ferquencia = float(input('Informe a frequência: '))
+
+# if nota >= 7:
+#     if frequencia >= 75:
+#         print('APROVADO')
+#     else:
+#         print('Boa nota, mas reprovado por falta')
+# else:
+#     print('Reprovado por nota! ')        
