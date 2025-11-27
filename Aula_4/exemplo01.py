@@ -52,3 +52,14 @@
 #         print('Boa nota, mas reprovado por falta')
 # else:
 #     print('Reprovado por nota! ')        
+
+# verificação automatica liberação de um pedido
+
+quantidade = float(input(' Qual a quantidade dísponivel em estoque? '))
+solicitado = float(input('Quantos produtos? '))
+peso = float(input('Qual peso total?'))
+
+if solicitado <= quantidade and peso <= 50:
+    print('seu pedido esta sendo separado')
+else:
+    print('o pedido nao pode ser enviado')
